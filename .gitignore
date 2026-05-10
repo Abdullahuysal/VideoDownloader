@@ -1,0 +1,24 @@
+# VS klasoru
+.vs/
+
+# Build ciktilari
+bin/
+obj/
+
+# Uygulama ayarlari (kullaniciya ozel)
+config.json
+
+# Debug sembolleri
+*.pdb
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# NuGet
+*.nupkg
+*.snupkg
+project.lock.json
+packages/
